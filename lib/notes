@@ -1,0 +1,35 @@
+
+what is firebase?
+    - backend services - platform  for mobile and web applications
+    - backend-as-a-service(BaaS)
+    - server side logic, databases, authentication, hosting etc.
+
+1. authentication
+2. real time databases
+3. cloud firestores
+4. hosting
+
+firebase authentication
+    - service provided by firebase that allows easily add user auth - app
+    - handle user login, register
+        - email and password
+        - google login
+
+benefits:   
+    1. easy integration
+    2. multiple sign in options
+    3. secure
+    4. cross platform
+
+
+
+firestores
+    -> cloud firestore
+        it is a no sql document db
+    
+    -> database that stores data in documents into collections
+    -> real time sync
+    -> offline support
+    -> multi platform
+    -> security
+    
